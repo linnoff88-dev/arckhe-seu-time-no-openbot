@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Seu time no OpenBot](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/)
+[![Seu time no OpenBot](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/index.html)
 
 **Você pode ter o seu próprio time de agentes trabalhando 24 horas, usando a IA que você já assina.**
 O OpenBot põe esse time no seu computador ou numa VPS. Este kit entrega o time pronto em
