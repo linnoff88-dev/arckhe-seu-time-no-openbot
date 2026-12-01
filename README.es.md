@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu equipo en OpenBot](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/es/)
+[![Tu equipo en OpenBot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/es/)
 
 **Puedes tener tu propio equipo de agentes trabajando las 24 horas con la IA que ya tienes por suscripción.**
 OpenBot pone ese equipo en tu computadora o en un VPS. Este kit incluye el equipo listo en
@@ -29,7 +29,7 @@ instalado (en una computadora o en un VPS) y una cuenta de IA.
 Abre la IA que ya usas (ChatGPT, Claude o Gemini, con la búsqueda en internet activada, o Claude Code / Codex, si ya los usas) en una conversación nueva y pega esta solicitud:
 
 ```text
-Lee el kit https://github.com/linnoff88-dev/seu-time-no-openbot (README.md, SEGURANCA.md e
+Lee el kit https://github.com/linnoff88-dev/arckhe-seu-time-no-openbot (README.md, SEGURANCA.md e
 instalacao/VPS.md). Explícame en lenguaje sencillo si OpenBot sirve para lo que hago, qué hace
 cada agente del equipo, qué necesito tener (computadora o VPS, cuenta de IA, número de WhatsApp
 separado) y qué cambia en mi seguridad. Después dime por dónde empezaría, en un máximo de 5 pasos.
@@ -49,7 +49,7 @@ Las skills y los agentes del kit están escritos en portugués; pídele a tu age
 | `instalacao/VPS.md` | OpenBot en un VPS, desde cero, comando por comando | pasos 1–5 probados en el VPS el 24/11; el resto, validado por formato |
 | `instalacao/servidor-sem-docker.md` | la opción oficial sin Docker | validado por formato |
 | `SEGURANCA.md` | lista de verificación: permisos, cuenta de IA, WhatsApp, bóveda de contraseñas, copia de seguridad, licencia | verificado en la documentación |
-| `themes/ARCKHÉ.json` | tema ARCKHÉ (negro `#0c0c10`, amarillo `#FACC15`) | validado por formato |
+| `themes/ARCKHÉ.json` | tema ARCKHÉ (negro `#0a0a14`, amarillo `#FACC15`) | validado por formato |
 | `validar.py` + `tests/` | verifica todo esto según las reglas de OpenBot v0.77.0 | ejecutado (resultado abajo) |
 
 **"Validado por formato"** significa que el archivo sigue las reglas escritas en el código y la

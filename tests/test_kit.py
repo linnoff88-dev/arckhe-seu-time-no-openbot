@@ -125,7 +125,7 @@ class TestTema(unittest.TestCase):
         self.assertEqual(validar.validar_tema(RAIZ / "themes" / "ARCKHÉ.json"), [])
 
     def test_tema_ARCKHÉ_tem_as_cores_da_marca(self):
-        self.assertEqual(self.base["colors"]["canvas"], "#0c0c10")
+        self.assertEqual(self.base["colors"]["canvas"], "#0a0a14")
         self.assertEqual(self.base["colors"]["accent"].upper(), "#FACC15")
 
     def test_cor_faltando_reprova(self):

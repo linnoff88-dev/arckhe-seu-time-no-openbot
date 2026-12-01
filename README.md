@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Seu time no OpenBot](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/index.html)
+[![Seu time no OpenBot](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/)
 
 **Você pode ter o seu próprio time de agentes trabalhando 24 horas, usando a IA que você já assina.**
 O OpenBot põe esse time no seu computador ou numa VPS. Este kit entrega o time pronto em
@@ -20,7 +20,7 @@ Para entender o que o kit faz e como ele muda o seu dia (sem parte técnica):
 computador ou num servidor, usando a assinatura que você já tem (ChatGPT/Codex, Claude, Gemini)
 ou modelos grátis. O kit traz quatro agentes prontos em português, um pacote para importar todos
 de uma vez, a instalação em Docker com proteções e backup, um checklist de segurança e o tema de
-cores do ARCKHÉ. Você precisa do OpenBot instalado (computador ou VPS) e de uma conta de IA.
+cores do ARCKHÉ AI. Você precisa do OpenBot instalado (computador ou VPS) e de uma conta de IA.
 
 ## Como começar (sem ser técnico)
 
@@ -28,7 +28,7 @@ Abra a IA que você já usa (ChatGPT, Claude ou Gemini, com a pesquisa na intern
 Claude Code / Codex, se você já usa) numa conversa nova e cole este pedido:
 
 ```text
-Leia o kit https://github.com/linnoff88-dev/seu-time-no-openbot (README.md, SEGURANCA.md e
+Leia o kit https://github.com/linnoff88-dev/arckhe-seu-time-no-openbot (README.md, SEGURANCA.md e
 instalacao/VPS.md). Me explique em linguagem simples: se o OpenBot serve para o que eu faço,
 o que cada agente do time faz, o que eu preciso ter (computador ou VPS, conta de IA, número
 de WhatsApp separado) e o que muda na minha segurança. Depois me diga, em até 5 passos, por
@@ -46,7 +46,7 @@ onde eu começaria. Não instale nada, não rode docker e não mude nada antes d
 | `instalacao/VPS.md` | OpenBot numa VPS, do zero, comando por comando | passos 1–5 testados na VPS em 24/11; o resto validado por formato |
 | `instalacao/servidor-sem-docker.md` | a opção oficial sem Docker | validado por formato |
 | `SEGURANCA.md` | checklist: permissão, conta de IA, WhatsApp, cofre de senhas, backup, licença | conferido na documentação |
-| `themes/ARCKHÉ.json` | tema ARCKHÉ (preto `#0c0c10`, amarelo `#FACC15`) | validado por formato |
+| `themes/arckhe.json` | tema ARCKHÉ AI (preto `#0a0a14`, amarelo `#FACC15`) | validado por formato |
 | `validar.py` + `tests/` | confere tudo isso contra as regras do OpenBot v0.77.0 | rodado (saída abaixo) |
 
 **"Validado por formato"** quer dizer: o arquivo segue as regras escritas no código e na
@@ -83,7 +83,7 @@ instalacao/seccomp.sha256       hash do seccomp.json oficial da tag v0.77.0
 instalacao/backup.sh            backup do /data com rotação
 instalacao/restaurar.sh         restauração (faz backup do estado atual antes)
 instalacao/achar-openbot.sh     acha o container e o volume (usado pelos dois acima)
-themes/ARCKHÉ.json               tema no formato "Theme palette files"
+themes/arckhe.json               tema no formato "Theme palette files"
 validar.py                      confere skills, tema, pacote, compose e scripts
 tests/test_kit.py               50 testes, sem docker
 ```
@@ -99,7 +99,7 @@ Saída real em 24/11/2026:
 
 ```
 OK    skills (4) no formato do openbot-skill-creator
-OK    tema (ARCKHÉ.json) no formato Theme palette files
+OK    tema (arckhe.json) no formato Theme palette files
 OK    manifesto de importação (openbot-agent-import v1)
 OK    pacote seu-time-openbot.zip (zip montado)
 OK    instalacao/compose.yaml (seccomp, no-new-privileges, memória, volume)
@@ -133,15 +133,15 @@ No OpenBot: **Server settings → Import**, escolha o `.zip`, marque os agentes 
 dá para criar as skills uma a uma: peça a um agente para registrar a pasta de `skills/<nome>`
 como skill local (`create_skill`, ver `openbot-skill-creator`).
 
-### Tema ARCKHÉ
+### Tema ARCKHÉ AI
 
 No app de computador, no Linux (no macOS e no Windows, a pasta `themes` fica dentro da pasta de
 dados do OpenBot):
 
 ```bash
 mkdir -p ~/.config/OpenBot/themes
-cp themes/ARCKHÉ.json ~/.config/OpenBot/themes/.ARCKHÉ.json.tmp
-mv ~/.config/OpenBot/themes/.ARCKHÉ.json.tmp ~/.config/OpenBot/themes/ARCKHÉ.json
+cp themes/arckhe.json ~/.config/OpenBot/themes/.arckhe.json.tmp
+mv ~/.config/OpenBot/themes/.arckhe.json.tmp ~/.config/OpenBot/themes/arckhe.json
 ```
 
 O `mv` troca o arquivo de uma vez, como pede o README do OpenBot. Depois: Settings > Appearance > Theme.
@@ -176,7 +176,7 @@ sudo bash backup.sh                                          # testado na VPS em
 | 7 | Importar o time | Server settings → Import → `seu-time-openbot.zip` | 🧠 | validado por formato |
 | 7b | Ligar o WhatsApp (opcional) | chip separado; Marketplace → Apps → WhatsApp → *A number only for OpenBot*. Quem responde é o *WhatsApp Orchestrator* do próprio OpenBot, que deve passar gastos ao Financeiro ([VPS.md](instalacao/VPS.md), passo 10) | 🧠 | não testado |
 | 8 | Baixar as permissões | cada agente em *Ask first* (SEGURANCA.md §1) | 🧠 | validado por formato |
-| 9 | Tema | copiar `themes/ARCKHÉ.json` para a pasta `themes` (acima) | ⚙️ | validado por formato |
+| 9 | Tema | copiar `themes/arckhe.json` para a pasta `themes` (acima) | ⚙️ | validado por formato |
 | 10 | Ligar as rotinas | uma por vez: Plano do dia, Resumo da semana, Revisão da semana | 🧠 | validado por formato |
 | 11 | Backup diário | `crontab`: `0 4 * * * cd /opt/openbot && bash backup.sh` + cópia para fora da VPS | ⚙️ | validado por formato |
 | 12 | Revisar o guia | revisor independente (`claude -p`, runbook `revisor-independente.md`) lê o guia publicado | 🤖 | feito em 24/11 |
@@ -185,7 +185,7 @@ sudo bash backup.sh                                          # testado na VPS em
 ## A prova
 
 O que rodou de verdade: o `validar.py` e os 50 testes deste repositório (saída acima) e, numa VPS
-de teste do ARCKHÉ em 24/11/2026, a subida do container com este `compose.yaml` e o `openbot
+de teste do ARCKHÉ AI em 24/11/2026, a subida do container com este `compose.yaml` e o `openbot
 status` (`OpenBot 0.77.0 · Memory: 5428 MiB free of 6144 MiB (ok) · Turns at the same time: at most 8`).
 O que **não** rodou ainda: login, provedor, WhatsApp, importação do pacote, as skills dentro de
 um agente, o tema no app e o backup contra o volume real.
@@ -204,4 +204,4 @@ licença paga dele.
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://ARCKHÉ AI): conteúdo aberto e gratuito sobre IA na prática.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot): conteúdo aberto e gratuito sobre IA na prática.

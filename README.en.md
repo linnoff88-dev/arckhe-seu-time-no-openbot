@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Your Team on OpenBot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/en/)
+[![Your Team on OpenBot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/en/)
 
 **You can have your own team of agents working 24 hours a day, using the AI subscription you already have.**
 OpenBot puts this team on your computer or a VPS. This kit provides a ready-made team
@@ -28,7 +28,7 @@ ARCKHÉ color theme. You need OpenBot installed (on your computer or VPS) and an
 Open the AI you already use (ChatGPT, Claude, or Gemini, with web search enabled, or Claude Code / Codex, if you already use them) in a new conversation and paste this request:
 
 ```text
-Read the kit at https://github.com/linnoff88-dev/seu-time-no-openbot (README.md, SEGURANCA.md, and
+Read the kit at https://github.com/linnoff88-dev/arckhe-seu-time-no-openbot (README.md, SEGURANCA.md, and
 instalacao/VPS.md). Explain in simple language whether OpenBot is suitable for what I do,
 what each agent on the team does, what I need (a computer or VPS, an AI account, a separate
 WhatsApp number), and how this affects my security. Then tell me, in up to 5 steps, where I
@@ -48,7 +48,7 @@ The kit's skills and agents are written in Portuguese; ask your agent to answer 
 | `instalacao/VPS.md` | OpenBot on a VPS, from scratch, command by command | steps 1–5 tested on the VPS on 24/11; the rest format validated |
 | `instalacao/servidor-sem-docker.md` | the official non-Docker option | format validated |
 | `SEGURANCA.md` | checklist: permissions, AI account, WhatsApp, password vault, backup, license | checked against the documentation |
-| `themes/ARCKHÉ.json` | ARCKHÉ theme (black `#0c0c10`, yellow `#FACC15`) | format validated |
+| `themes/ARCKHÉ.json` | ARCKHÉ theme (black `#0a0a14`, yellow `#FACC15`) | format validated |
 | `validar.py` + `tests/` | checks all of this against the OpenBot v0.77.0 rules | run (output below) |
 
 **“Format validated”** means the file follows the rules in OpenBot’s code and documentation, and
