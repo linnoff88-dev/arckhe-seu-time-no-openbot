@@ -210,4 +210,4 @@ requires a paid license.
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI): open and free content about practical AI.
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): open and free content about practical AI.

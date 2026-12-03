@@ -209,4 +209,4 @@ requiere una licencia paga.
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI): contenido abierto y gratuito sobre IA en la práctica.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): contenido abierto y gratuito sobre IA en la práctica.
