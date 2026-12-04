@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu equipo en OpenBot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/es/)
+[![Tu equipo en OpenBot](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/)](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/guia/es/)
 
 **Puedes tener tu propio equipo de agentes trabajando las 24 horas con la IA que ya tienes por suscripción.**
 OpenBot pone ese equipo en tu computadora o en un VPS. Este kit incluye el equipo listo en
