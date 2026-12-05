@@ -9,7 +9,7 @@ Use uma destas. Se a pessoa criar outra, acrescente aqui e avise.
 | Transporte | combustível, ônibus, metrô, app de corrida, estacionamento, pedágio |
 | Saúde | farmácia, consulta, exame, plano de saúde, academia |
 | Educação | curso, livro, material escolar, mensalidade |
-| Lazer | cARCKHÉ, show, viagem, bar, streaming |
+| Lazer | cinema, show, viagem, bar, streaming |
 | Compras | roupa, eletrônico, presente, casa e decoração |
 | Contas e serviços | celular, assinatura de software, taxa bancária, seguro |
 | Trabalho | material de escritório, ferramenta, assinatura de IA |
