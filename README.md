@@ -204,4 +204,4 @@ licença paga dele.
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot): conteúdo aberto e gratuito sobre IA na prática.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seu-time-no-openbot/): conteúdo aberto e gratuito sobre IA na prática.
